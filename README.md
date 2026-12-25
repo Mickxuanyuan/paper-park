@@ -74,3 +74,7 @@ m([-1, 0], [1, 0], [0.05, 0.6], { n: 1 }) // 往后折，只动最后面一层
 ```
 
 写完运行 `npm run test:models`，层数选错或折痕冲突会直接指出是哪一步。
+
+## 许可证
+
+本项目代码以 [MIT 许可证](LICENSE) 开源。第三方部分沿用各自的许可证：three.js（MIT）、Material Symbols 图标（Apache 2.0）、字体（SIL OFL 1.1）。
