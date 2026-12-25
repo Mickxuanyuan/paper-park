@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff8f5">
+<meta name="description" content="折纸乐园：每一步都能 3D 旋转、慢放和回看的折纸教程，从郁金香到千纸鹤，跟着折就会。">
+<title>折纸乐园 · 可以旋转着看的 3D 折纸教程</title>
+<link rel="icon" href="assets/ui/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/guide.css">
+</head>
+<body>
+<header><div class="wrap"><a href="./index.html" class="brand"><img src="assets/ui/icon.svg" alt="" width="44" height="44"><span><b>Paper Park</b><small>折纸乐园</small></span></a><nav aria-label="主导航"></nav><form id="search" role="search"><input type="search" placeholder="搜千纸鹤、飞机、小船…" aria-label="搜索折纸作品"><button aria-label="搜索"></button></form></div></header>
+<main class="wrap">
+<div id="notice" role="alert" hidden></div>
+<div id="home">
+<div id="hub"></div>
+<section id="hero">
+<div class="intro"><span class="badge" id="daily"></span><h1>今天想折点什么？</h1><p>每一步都能转着看、慢慢放。纸往哪折、折到哪里，一眼就明白。</p><div class="cta"><button id="random" class="lilac"></button><button id="starter" class="primary"></button></div></div>
+<button id="pick"></button>
+</section>
+</div>
+<div id="banner" hidden></div>
+<section id="learnPage" hidden></section>
+<section id="catalog">
+<div class="heading"><h2 id="title"></h2><small id="count" role="status"></small><button id="clear" hidden>清除筛选</button><div id="level" role="group" aria-label="筛选难度"></div></div>
+<div id="cats" role="group" aria-label="筛选分类"></div><div id="grid"></div>
+</section>
+</main>
+<footer><div class="wrap"><p id="safety"></p></div></footer>
+<dialog id="tutorial" aria-labelledby="modelName"></dialog>
+<div id="printSheet"></div>
+<!-- 传统脚本，共享全局作用域：加载顺序不可调整。这样双击 index.html 就能用 -->
+<script src="src/vendor/three.js"></script>
+<script src="src/core/fold.js"></script>
+<script src="src/data/models.js"></script>
+<script src="src/core/viewer.js"></script>
+<script src="src/app/icons.js"></script>
+<script src="src/app/app.js"></script>
+</body>
+</html>
